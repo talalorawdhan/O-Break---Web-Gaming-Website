@@ -1,0 +1,206 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Sora semibold";
+}
+
+body {
+    background-color: #ffc801;
+    background-image: url(../images/wall.png);
+    background-size: 350px;
+    height: 140vh;
+    color: #141f23;
+}
+
+header {
+    padding: 0 165px;
+    height: 20vh;
+    background-color: #fe4a4b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #141f23;
+    box-shadow: 5px 5px #141f23;
+    align-content: end;    
+}
+
+header h3 {
+    float: left;
+    width: 55px;
+}
+
+.fa-brands, .fa-regular {
+    font-size: 25px;
+}
+
+.fa-solid {
+    font-size: 30px;
+}
+
+header h3 a {
+    text-decoration: none;
+}
+
+header h3 a:hover {
+    color: #fef3f9;
+}
+
+.title {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    align-items: center;
+}
+
+.title h1 {
+    font-family: "syne extrabold";
+    font-weight: 900;
+    margin-right: 10px;
+}
+
+.title h2 {
+    font-size: 11px;
+}
+
+a {
+    color: #141f23;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #fe4a4b;
+}
+
+button {
+    background-color: #00c496;
+    padding: 10px;
+    border: 2px solid #141f23;
+    box-shadow: 5px 5px #141f23;
+    width: 100%;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #fef3f9;
+    color: #fe4a4b;
+    transform: translate(5px, 5px);
+    box-shadow: 0px 0px #141f23;
+}
+
+main {
+    margin: 30px 10%;
+    height: 115vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 90vh;
+    justify-content: space-between;
+    width: 90%;
+    }
+
+
+form h3 {
+    font-family: "syne extrabold";
+    font-size: 32px;
+    text-align: center;
+}
+
+form h2 {
+    font-family: syne semibold;
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    width: 100%;
+    border: 2px solid #141f23;
+    box-shadow: 5px 5px #141f23;
+    transition: 0.3s;
+}
+
+input:hover {
+    border: 2px solid #141f23;
+    transform: translate(2.5px, 2.5px);
+    box-shadow: 2.5px 2.5px #141f23;
+}
+
+input:focus {
+    background-color: #fef3f9;
+    color: #fe4a4b;
+    transform: translate(5px, 5px);
+    outline: none;
+}
+
+.inputfield {
+    margin: 10px 0px;
+}
+
+.al {
+    width: 50%;
+    font-size: 14px;
+    margin: 10px 0px;
+    background-color: red;
+}
+
+.al button{
+    width: 100%;
+}
+
+.container {
+    width: 50%;
+    flex-direction: column;
+}
+
+.oc{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.oc p{
+    margin-bottom: 10px;
+}
+
+.oc ul{
+    display: flex;
+    width: 60%;
+    justify-content: space-between;
+    list-style: none;
+    align-items: center;
+}
+
+.fa-brands{
+    font-size: 25px;
+    margin: 0px 10px;
+}
+
+footer {
+    padding: 0 165px;
+    height: 5vh;
+    display: flex;
+    background-color: #141f23;
+    color: #ffc801;
+    justify-content: center;
+    align-items: center;
+    letter-spacing: 4px;
+    word-spacing: 3px;
+}
+
+#foot {
+    font-family: sora;
+    font-size: 14px;
+}

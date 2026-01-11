@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport">
+    <title>O'Break - Community</title>
+    <link rel="stylesheet" href="../css/community.css">
+</head>
+<body>
+    <header>
+    <h3><a href="../index.html">&lt;Home</a></h3>
+    <div class="title">
+        <h1>
+            O'Break
+        </h1>
+        <h2>
+            A web games collection
+        </h2>
+    </div>
+    </header>
+
+    <main>
+        <div class="mainTitle">
+            <h2>Community</h2>
+            <h3>Discover the community of O'Break</h3>
+        </div>
+        <section class="gallery">
+            <div class="galleryHeader">
+                <h2>Gallery</h2>
+                <h3>Screenshots, Fanart, etc.</h3>
+            </div>
+            <div class="imageSlider">
+                
+            </div>
+        </section>
+        <div class="lower">
+        <section class="chatRooms">
+            <div class="chatHeader">
+                <h2>Chat Rooms</h2>
+                <h3>Reach people with the same interests as you!</h3>
+            </div>
+            <div class="chatSlider">
+                <ul>
+                    <li class="chat">
+                        <h4>pla1</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla2</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla3</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla4</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla5</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla6</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla7</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla8</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                    <li class="chat">
+                        <h4>pla9</h4>
+                        <a href="#"><button>join</button></a>
+                    </li><hr>
+                </ul>
+            </div>
+        </section>
+        <section class="friends">
+            <div class="friendsHeader">
+                <h2>Friends</h2>
+            </div>
+            <div class="friendsList">
+                <ul>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro1</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro2</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro3</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro4</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro5</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro5</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro5</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                    <li class="freind">
+                        <h4><img src="../images/img1.jpg" alt="icon" class="icon">Bro5</h4>
+                        <a href="#"><button>chat</button></a>
+                    </li><hr>
+                </ul>
+            </div>
+        </section>
+        </div>
+    </main>
+
+    <footer>
+        <p id="foot">
+            &copy; 2026 O'Break .All copyright reserved.
+        </p>
+    </footer>
+    </body>
+</body>
+</html>
